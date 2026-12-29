@@ -1,0 +1,246 @@
+{
+  "format": 1,
+  "name": "Mushroom",
+  "author": "afiqiqmal",
+  "licence": "MIT",
+  "description": "A red mushroom with a loose hat, with small ones as subagents.",
+  "captain": "captain.glb",
+  "helper": "helper.glb",
+  "style": "cartoon",
+  "view": {
+    "zoom": 0.94,
+    "x": 0,
+    "y": -0.02
+  },
+  "helperView": {
+    "zoom": 0.94,
+    "x": 0,
+    "y": -0.02
+  },
+  "sounds": {
+    "needs_approval": "ask.wav",
+    "your_turn": "done.wav",
+    "failed": "oh-no.wav"
+  },
+  "once": [
+    "Faint"
+  ],
+  "animations": {
+    "idle": [
+      "Sit",
+      "Look",
+      "Snail",
+      "Yawn",
+      "Bloom",
+      "HatSpin"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Scratch",
+      "Overheat"
+    ],
+    "running_tool": [
+      "Type",
+      "Frenzy",
+      "Juggle",
+      "Sprint",
+      "Lift",
+      "HatDrum",
+      "Stir",
+      "Hammer"
+    ],
+    "waiting_subagent": [
+      "Tap",
+      "Watch",
+      "Mug",
+      "Whistle",
+      "Peek"
+    ],
+    "needs_approval": [
+      "Wave",
+      "Hop",
+      "Sign",
+      "HatTip",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Cheer",
+      "Bow",
+      "Tada",
+      "Dance",
+      "Offer"
+    ],
+    "failed": [
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "HatDrop",
+      "Faint"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "SnailTop",
+      "Stare"
+    ],
+    "ended": [
+      "Sleep",
+      "Flop",
+      "HatNap",
+      "Float"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea",
+      "Pace"
+    ],
+    "typing": [
+      "Type",
+      "Frenzy",
+      "Peck",
+      "Groove",
+      "HatDrum"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift",
+      "Sprint"
+    ],
+    "searching": [
+      "Magnify",
+      "Spyglass",
+      "Rummage",
+      "Look",
+      "Peek"
+    ],
+    "completed": [
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Cheer",
+      "Dance"
+    ],
+    "stopped": [
+      "Sleep",
+      "Flop",
+      "HatNap",
+      "Float"
+    ]
+  },
+  "helperAnimations": {
+    "idle": [
+      "Sit",
+      "Look",
+      "Snail",
+      "Yawn",
+      "Bloom",
+      "HatSpin"
+    ],
+    "thinking": [
+      "Ponder",
+      "Idea",
+      "Pace",
+      "Scratch",
+      "Overheat"
+    ],
+    "running_tool": [
+      "Type",
+      "Frenzy",
+      "Juggle",
+      "Sprint",
+      "Lift",
+      "HatDrum",
+      "Stir",
+      "Hammer"
+    ],
+    "waiting_subagent": [
+      "Tap",
+      "Watch",
+      "Mug",
+      "Whistle",
+      "Peek"
+    ],
+    "needs_approval": [
+      "Wave",
+      "Hop",
+      "Sign",
+      "HatTip",
+      "Bell",
+      "Knock"
+    ],
+    "your_turn": [
+      "Cheer",
+      "Bow",
+      "Tada",
+      "Dance",
+      "Offer"
+    ],
+    "failed": [
+      "Rain",
+      "Dizzy",
+      "Sulk",
+      "HatDrop",
+      "Faint"
+    ],
+    "unresponsive": [
+      "Droop",
+      "Doze",
+      "SnailTop",
+      "Stare"
+    ],
+    "ended": [
+      "Sleep",
+      "Flop",
+      "HatNap",
+      "Float"
+    ],
+    "planning": [
+      "Blueprint",
+      "Checklist",
+      "Ponder",
+      "Idea",
+      "Pace"
+    ],
+    "typing": [
+      "Type",
+      "Frenzy",
+      "Peck",
+      "Groove",
+      "HatDrum"
+    ],
+    "hammering": [
+      "Hammer",
+      "Saw",
+      "Bonk",
+      "Lift",
+      "Sprint"
+    ],
+    "searching": [
+      "Magnify",
+      "Spyglass",
+      "Rummage",
+      "Look",
+      "Peek"
+    ],
+    "completed": [
+      "AllDone",
+      "Twirl",
+      "Tada",
+      "Cheer",
+      "Dance"
+    ],
+    "stopped": [
+      "Sleep",
+      "Flop",
+      "HatNap",
+      "Float"
+    ]
+  }
+}
